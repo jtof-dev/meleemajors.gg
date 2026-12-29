@@ -1,0 +1,33 @@
+tournaments:
+  - tournament: "https://www.start.gg/tournament/port-priority-dx/event/melee-singles"
+
+  - tournament: "https://www.start.gg/tournament/taking-back-tampa-the-movie/event/melee-singles"
+    name: Taking Back Tampa
+
+  - tournament: "https://parry.gg/blitz-box-01a1c611/melee-singles"
+    players: { 4: hungrybox }
+
+  - tournament: "https://www.start.gg/tournament/somnio-noctem-2/event/melee-singles-somnio-noctem-2"
+    players:
+      {
+        0: ludking,
+        1: Zin,
+        2: Skullbro,
+        3: Nekokaze,
+        4: Frogchip,
+        5: Psylo,
+        6: Styn,
+        7: Madness,
+      }
+
+tournamentsTemplate:
+  - tournament: "url to melee singles"
+    name: name override
+    top8: YYYY-MM-DD hh:mmPM # in the tournament's timezone (not implemented yet)
+    schedule: "url to schedule image" # can be a relative path to a cached image, typically "./site/assets/schedules/" or something similar
+    stream: "url to stream"
+    players:
+      { 0: name, 1: name, 2: name, 3: name, 4: name, 5: name, 6: name, 7: name }
+    cityState: city and state
+    # below are potetnail new additions
+    email: False # true by default; set to disable email reminders for smaller tournaments

@@ -1,0 +1,46 @@
+[
+  {
+    "bracketUrl": "https://www.start.gg/tournament/port-priority-dx/event/melee-singles"
+  },
+  {
+    "bracketUrl": "https://www.start.gg/tournament/taking-back-tampa-the-movie/event/melee-singles",
+    "name": "Taking Back Tampa"
+  },
+  {
+    "bracketUrl": "https://parry.gg/blitz-box-01a1c611/melee-singles"
+  },
+  {
+    "bracketUrl": "https://www.start.gg/tournament/genesis-x4/event/melee-singles"
+  },
+  {
+    "bracketUrl": "https://www.start.gg/tournament/somnio-noctem-2/event/melee-singles-somnio-noctem-2",
+    "player0": "ludking",
+    "player1": "Zin",
+    "player2": "Skullbro",
+    "player3": "Nekokaze",
+    "player4": "Frogchip",
+    "player5": "Psylo",
+    "player6": "Styn",
+    "player7": "Madness"
+  },
+  {
+    "bracketUrl": "https://www.start.gg/tournament/zenkoku-taikai-5-ultimate-chapter/event/zenkoku-taikai-5-melee",
+    "name": "Zenkoku Taikai 5",
+    "city-and-state": "Providencia, RM",
+    "player0": "Chape",
+    "player1": "Rocket",
+    "player2": "Dark",
+    "player3": "Roche",
+    "player4": "Vixito",
+    "player5": "Crono",
+    "player6": "Idle",
+    "player7": "OldNova"
+  },
+  {
+    "bracketUrl": "https://www.start.gg/tournament/amsa-s-island/event/melee-singles"
+  },
+  {
+    "bracketUrl": "https://www.start.gg/tournament/get-on-my-level-2027-canadian-fighting-game-championships/event/super-smash-bros-melee-singles",
+    "name": "Get On My Level 2027"
+  }
+]
