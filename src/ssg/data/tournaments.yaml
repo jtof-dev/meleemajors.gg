@@ -1,7 +1,7 @@
 tournaments:
   - tournament: "https://www.start.gg/tournament/port-priority-dx/event/melee-singles"
 
-  - tournament: "https://www.start.gg/tournament/taking-back-tampa-the-movie/event/melee-singles"
+  - tournament: "https://www.startttttttt.gg/tournament/taking-back-tampa-the-movie/event/melee-singles"
     name: Taking Back Tampa
 
   - tournament: "https://parry.gg/blitz-box-01a1c611/melee-singles"
@@ -21,7 +21,7 @@ tournaments:
       }
 
 tournamentsTemplate:
-  - tournament: "url to melee singles"
+  - tournament: "url to melee singles" # link to melee singles bracket
     name: name override
     top8: YYYY-MM-DD hh:mmPM # in the tournament's timezone (not implemented yet)
     schedule: "url to schedule image" # can be a relative path to a cached image, typically "./site/assets/schedules/" or something similar
@@ -29,5 +29,6 @@ tournamentsTemplate:
     players:
       { 0: name, 1: name, 2: name, 3: name, 4: name, 5: name, 6: name, 7: name }
     cityState: city and state
+    slug: slug
     # below are potetnail new additions
     email: False # true by default; set to disable email reminders for smaller tournaments
