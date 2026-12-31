@@ -3,11 +3,15 @@ from urllib.parse import urlparse
 
 import yaml
 
+from .startgg import main as startgg
+
+# from ssg.clients import startgg
+
 
 def main():
-    THIS_DIR = Path(__file__).resolve().parent  # ./ssg/
-    # SITE_DIR = THIS_DIR.parents[1] / "site"  # ../../site/
-    DATA_DIR = THIS_DIR / "data"
+    THIS_DIR = Path(__file__).resolve().parent  # ./generators
+    SSG_DIR = THIS_DIR.parent  # ../ (ssg)
+    DATA_DIR = SSG_DIR / "data"
     TOURNAMENTS_YAML_FILE = DATA_DIR / "tournaments.yaml"
 
     with open(TOURNAMENTS_YAML_FILE, encoding="utf-8") as f:
@@ -20,12 +24,12 @@ def main():
         if (
             is_domain(host, "start.gg") and len(parts) >= 2 and parts[0] == "tournament"
         ):  # url must have a domain of 'start.gg', have enough subdirectories, and contain 'tournament'
-            # print("startgg")
             slug = parts[1]  # ex: port-priority-dx
             full = parsedUrl.path.strip("/")  # ex: tournament/port-priority-dx/event...
             # print(slug)
             # print(full)
             # call startgg scraper
+            startgg(slug, full)
 
         elif is_domain(host, "parry.gg"):
             print("parrygg")

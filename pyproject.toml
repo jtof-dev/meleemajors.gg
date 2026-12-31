@@ -7,6 +7,7 @@ authors = [{ name = "Andy Babcock", email = "andybabcock@jtof.dev" }]
 requires-python = ">=3.14"
 dependencies = [
     "djlint>=1.45.2",
+    "dotenv>=0.9.9",
     "jinja2>=3.1.6",
     "livereload>=2.7.1",
     "pyyaml>=6.0.3",
@@ -15,8 +16,8 @@ dependencies = [
 
 [project.scripts]
 ssg = "ssg.generators.site_generator:main"
-# ssg = "ssg.cli:main"
-liveserver = "ssg.live_server:main"
+liveserver = "ssg.utils.live_server:main"
+scrape = "ssg.clients.client:main"
 
 [build-system]
 requires = ["uv_build>=0.12.9,<0.13.0"]

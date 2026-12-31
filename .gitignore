@@ -13,3 +13,4 @@ ssg.old/src/cards/
 .venv
 src/ssg/__pycache__
 src/ssg/**/__pycache__
+.env
