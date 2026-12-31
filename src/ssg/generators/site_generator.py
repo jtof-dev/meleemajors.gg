@@ -4,7 +4,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from jinja2 import Environment, PackageLoader, Template
+from jinja2 import Environment, PackageLoader, StrictUndefined, Template
 
 # using .resolve() forces an absolute path to where this script is located. using that, we can safely write relative paths
 THIS_DIR = Path(__file__).resolve().parent  # ./builders/
@@ -17,7 +17,9 @@ DESTINATION_FILE_LOCATION = PROJECT_ROOT / "site" / "index.html"
 
 def main():
 
-    env = Environment(loader=PackageLoader("ssg", "templates"))
+    env = Environment(
+        loader=PackageLoader("ssg", "templates"), undefined=StrictUndefined
+    )
     template = env.get_template("template.html")
 
     tournamentsJson = json.loads(DATA_FILE.read_text(encoding="utf-8"))

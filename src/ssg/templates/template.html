@@ -60,14 +60,14 @@
             {% if tournament.scheduleUrl != none %}
               <a href="{{ tournament.scheduleUrl }}"
                  target="_blank"
-                 class="card-button{{ tournament.scheduleLinkClass }}"
+                 class="card-button"
                  data-umami-event="schedule-clicked"
                  data-umami-event-name="{{ tournament.name }}">Schedule</a>
             {% endif %}
             {% if tournament.streamUrl != none %}
               <a href="{{ tournament.streamUrl }}"
                  target="_blank"
-                 class="card-button stream-button{{ tournament.streamLinkClass }}"
+                 class="card-button stream-button"
                  data-umami-event="stream-clicked"
                  data-umami-event-name="{{ tournament.name }}">Stream</a>
             {% endif %}
