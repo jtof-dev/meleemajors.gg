@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.scripts]
-ssg = "ssg:main"
+ssg = "ssg.generators.site_generator:main"
 # ssg = "ssg.cli:main"
 liveserver = "ssg.live_server:main"
 
